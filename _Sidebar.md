@@ -1,0 +1,11 @@
+
+1. [Home](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki)
+2. [Getting Started](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Getting-Started)
+3. [First Run](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/First-Run)
+4. [Begin: Create your own list](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Begin:-Create-your-own-list)
+5. [Load: Create list from file](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Load:-Create-list-from-file)
+6. [Main Menu](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Main-Menu)
+7. [Select Punishment](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Select-Punishment)
+8. [Manage Punishments](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Manage-Punishments)
+9. [Export List](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Export-List)
+10. [Troubleshooting](https://github.com/midnightreaver/RandomPunishmentGenerator-UI/wiki/Troubleshooting)
